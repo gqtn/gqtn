@@ -20,9 +20,9 @@ save_to_clipboard = true
 
 [font]
 size = 12
-#normal={ family = "ComicShannsMono Nerd Font Mono" }
+normal={ family = "ComicShannsMono Nerd Font Mono" }
 #normal={ family = "Hack Nerd Font Mono" }
-normal={ family = "JetBrainsMono NFM", style = "Medium" }
+#normal={ family = "JetBrainsMono NFM", style = "Medium" }
 
 offset={ x = 0, y = 2 }
 

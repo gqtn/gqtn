@@ -28,11 +28,9 @@ You can check out my archives [here](https://github.com/gqtn/gqtn/tree/main/dotf
 | System | Name | Project site |
 | --- | --- | --- |
 | OS | Arch Linux | https://archlinux.org |
-| TWM | i3wm | https://i3wm.org/ |
-| Bar | Polybar | https://polybar.github.io/ |
-| Menu | Rofi | https://github.com/davatorium/rofi |
+| TWM | Sway | https://swaywm.org |
+| Desktop Shell | Noctalia | https://noctalia.dev/#noctalia |
 | Terminal | Alacritty | https://alacritty.org/ |
-| Compositor | Picom | https://github.com/yshui/picom |
 
 ---
 ### 🐧 For Void Linux users

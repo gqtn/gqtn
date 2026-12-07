@@ -30,6 +30,7 @@ fi
 # Load custom aliases and functions
 [[ -f $HOME/.bash-alias ]] && . $HOME/.bash-alias
 [[ -f $HOME/.bash-functions ]] && . $HOME/.bash-functions
+[[ -f $HOME/.bash-atielo ]] && . $HOME/.bash-atielo
 
 # LANGUAGE CONFIGURATION
 # Set the locale to English (US)
